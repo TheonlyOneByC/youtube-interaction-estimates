@@ -1,3 +1,4 @@
+
 # Estimates
 
 Guesses use the like and comment rates of the Rick Astley official video. Results vary slightly on each run.
@@ -34,3 +35,6 @@ Guesses use the like and comment rates of the Rick Astley official video. Result
 | Rick animated | [Socialcounts](https://socialcounts.org/youtube-video-live-view-count/LLFhKaqnWwk) | March 2026 |
 | 1-hour loop | [Socialcounts](https://socialcounts.org/youtube-video-live-view-count/rTgj1HxmUbg) | July 2026 |
 | 12-hour loop | [Socialcounts](https://socialcounts.org/youtube-video-live-view-count/zL19uMsnpSU) | April 2026 |
+
+Subs and Dislikes not here beacuse they ** cannot ** be compared.
+The info isn't public
